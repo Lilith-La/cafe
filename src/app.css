@@ -1,0 +1,30 @@
+:root {
+  --bg: #0f0f14;
+  --bg-secondary: #181825;
+  --text: #f5e6cc;
+  --muted: rgba(245, 230, 204, 0.7);
+  --accent: #cba6f7;
+  --accent-2: #89dceb;
+  --glass: rgba(255, 255, 255, 0.06);
+  --border: rgba(255, 255, 255, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Space Grotesk", sans-serif;
+  overflow-x: hidden;
+}
+
+button {
+  font-family: inherit;
+}
